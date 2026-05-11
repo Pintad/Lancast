@@ -1,0 +1,654 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		OF2000000000000000000001 /* OpenFlowCastApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000001 /* OpenFlowCastApp.swift */; };
+		OF2000000000000000000002 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000002 /* AppContainer.swift */; };
+		OF2000000000000000000003 /* OpenFlowCastError.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000003 /* OpenFlowCastError.swift */; };
+		OF2000000000000000000004 /* AppSessionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000004 /* AppSessionState.swift */; };
+		OF2000000000000000000005 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000005 /* MainView.swift */; };
+		OF2000000000000000000006 /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000006 /* MainViewModel.swift */; };
+		OF2000000000000000000007 /* PreviewData.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000007 /* PreviewData.swift */; };
+		OF2000000000000000000008 /* LogEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000008 /* LogEntry.swift */; };
+		OF2000000000000000000009 /* MediaFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000009 /* MediaFile.swift */; };
+		OF200000000000000000000A /* MediaMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000000A /* MediaMetadata.swift */; };
+		OF200000000000000000000B /* PlaybackDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000000B /* PlaybackDevice.swift */; };
+		OF200000000000000000000C /* PlaybackStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000000C /* PlaybackStatus.swift */; };
+		OF200000000000000000000D /* PreparedStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000000D /* PreparedStream.swift */; };
+		OF200000000000000000000E /* SubtitleTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000000E /* SubtitleTrack.swift */; };
+		OF200000000000000000000F /* TranscodingJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000000F /* TranscodingJob.swift */; };
+		OF2000000000000000000010 /* CastTransportProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000010 /* CastTransportProtocol.swift */; };
+		OF2000000000000000000011 /* MockCastTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000011 /* MockCastTransport.swift */; };
+		OF2000000000000000000012 /* DeviceDiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000012 /* DeviceDiscoveryService.swift */; };
+		OF2000000000000000000013 /* HTTPStreamingServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000013 /* HTTPStreamingServer.swift */; };
+		OF2000000000000000000014 /* LoggingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000014 /* LoggingService.swift */; };
+		OF2000000000000000000015 /* FFprobeMediaInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000015 /* FFprobeMediaInspector.swift */; };
+		OF2000000000000000000016 /* MediaInspectorProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000016 /* MediaInspectorProtocol.swift */; };
+		OF2000000000000000000017 /* PlaybackControlService.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000017 /* PlaybackControlService.swift */; };
+		OF2000000000000000000018 /* PlaybackCompatibilityAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000018 /* PlaybackCompatibilityAnalyzer.swift */; };
+		OF2000000000000000000019 /* StreamPreparationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000019 /* StreamPreparationService.swift */; };
+		OF200000000000000000001A /* SubtitleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000001A /* SubtitleService.swift */; };
+		OF200000000000000000001B /* TranscodingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000001B /* TranscodingService.swift */; };
+		OF200000000000000000001C /* AppKitFilePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000001C /* AppKitFilePicker.swift */; };
+		OF200000000000000000001D /* BinaryLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000001D /* BinaryLocator.swift */; };
+		OF200000000000000000001E /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000001E /* Formatting.swift */; };
+		OF200000000000000000001F /* LocalIPAddress.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000001F /* LocalIPAddress.swift */; };
+		OF2000000000000000000020 /* ProcessRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000020 /* ProcessRunner.swift */; };
+		OF2000000000000000000021 /* PlaybackSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000023 /* PlaybackSession.swift */; };
+		OF2000000000000000000022 /* PlaybackSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000024 /* PlaybackSessionManager.swift */; };
+		OF2000000000000000000023 /* PlaybackSessionStateMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000025 /* PlaybackSessionStateMachine.swift */; };
+		OF2000000000000000000024 /* MediaTrackSelection.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000026 /* MediaTrackSelection.swift */; };
+		OF2000000000000000000025 /* CastTransportFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000027 /* CastTransportFactory.swift */; };
+		OF2000000000000000000026 /* ChromecastTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000028 /* ChromecastTransport.swift */; };
+		OF2000000000000000000027 /* SleepPreventer.swift in Sources */ = {isa = PBXBuildFile; fileRef = OF1000000000000000000029 /* SleepPreventer.swift */; };
+		OF2000000000000000000028 /* Tools in Resources */ = {isa = PBXBuildFile; fileRef = OF100000000000000000002A /* Tools */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		OF0000000000000000000003 /* OpenFlowCast.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenFlowCast.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		OF1000000000000000000001 /* OpenFlowCastApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenFlowCastApp.swift; sourceTree = "<group>"; };
+		OF1000000000000000000002 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		OF1000000000000000000003 /* OpenFlowCastError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenFlowCastError.swift; sourceTree = "<group>"; };
+		OF1000000000000000000004 /* AppSessionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSessionState.swift; sourceTree = "<group>"; };
+		OF1000000000000000000005 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		OF1000000000000000000006 /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+		OF1000000000000000000007 /* PreviewData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewData.swift; sourceTree = "<group>"; };
+		OF1000000000000000000008 /* LogEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogEntry.swift; sourceTree = "<group>"; };
+		OF1000000000000000000009 /* MediaFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaFile.swift; sourceTree = "<group>"; };
+		OF100000000000000000000A /* MediaMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaMetadata.swift; sourceTree = "<group>"; };
+		OF100000000000000000000B /* PlaybackDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackDevice.swift; sourceTree = "<group>"; };
+		OF100000000000000000000C /* PlaybackStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackStatus.swift; sourceTree = "<group>"; };
+		OF100000000000000000000D /* PreparedStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreparedStream.swift; sourceTree = "<group>"; };
+		OF100000000000000000000E /* SubtitleTrack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleTrack.swift; sourceTree = "<group>"; };
+		OF100000000000000000000F /* TranscodingJob.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscodingJob.swift; sourceTree = "<group>"; };
+		OF1000000000000000000010 /* CastTransportProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CastTransportProtocol.swift; sourceTree = "<group>"; };
+		OF1000000000000000000011 /* MockCastTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockCastTransport.swift; sourceTree = "<group>"; };
+		OF1000000000000000000012 /* DeviceDiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceDiscoveryService.swift; sourceTree = "<group>"; };
+		OF1000000000000000000013 /* HTTPStreamingServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPStreamingServer.swift; sourceTree = "<group>"; };
+		OF1000000000000000000014 /* LoggingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggingService.swift; sourceTree = "<group>"; };
+		OF1000000000000000000015 /* FFprobeMediaInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FFprobeMediaInspector.swift; sourceTree = "<group>"; };
+		OF1000000000000000000016 /* MediaInspectorProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaInspectorProtocol.swift; sourceTree = "<group>"; };
+		OF1000000000000000000017 /* PlaybackControlService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackControlService.swift; sourceTree = "<group>"; };
+		OF1000000000000000000018 /* PlaybackCompatibilityAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackCompatibilityAnalyzer.swift; sourceTree = "<group>"; };
+		OF1000000000000000000019 /* StreamPreparationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamPreparationService.swift; sourceTree = "<group>"; };
+		OF100000000000000000001A /* SubtitleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitleService.swift; sourceTree = "<group>"; };
+		OF100000000000000000001B /* TranscodingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscodingService.swift; sourceTree = "<group>"; };
+		OF100000000000000000001C /* AppKitFilePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppKitFilePicker.swift; sourceTree = "<group>"; };
+		OF100000000000000000001D /* BinaryLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BinaryLocator.swift; sourceTree = "<group>"; };
+		OF100000000000000000001E /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		OF100000000000000000001F /* LocalIPAddress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalIPAddress.swift; sourceTree = "<group>"; };
+		OF1000000000000000000020 /* ProcessRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessRunner.swift; sourceTree = "<group>"; };
+		OF1000000000000000000021 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		OF1000000000000000000022 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		OF1000000000000000000023 /* PlaybackSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackSession.swift; sourceTree = "<group>"; };
+		OF1000000000000000000024 /* PlaybackSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackSessionManager.swift; sourceTree = "<group>"; };
+		OF1000000000000000000025 /* PlaybackSessionStateMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackSessionStateMachine.swift; sourceTree = "<group>"; };
+		OF1000000000000000000026 /* MediaTrackSelection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaTrackSelection.swift; sourceTree = "<group>"; };
+		OF1000000000000000000027 /* CastTransportFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CastTransportFactory.swift; sourceTree = "<group>"; };
+		OF1000000000000000000028 /* ChromecastTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChromecastTransport.swift; sourceTree = "<group>"; };
+		OF1000000000000000000029 /* SleepPreventer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepPreventer.swift; sourceTree = "<group>"; };
+		OF100000000000000000002A /* Tools */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Tools; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		OF0000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		OF0000000000000000000005 = {
+			isa = PBXGroup;
+			children = (
+				OF0000000000000000000006 /* OpenFlowCast */,
+				OF0000000000000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000006 /* OpenFlowCast */ = {
+			isa = PBXGroup;
+			children = (
+				OF0000000000000000000008 /* App */,
+				OF0000000000000000000009 /* Features */,
+				OF000000000000000000000A /* Core */,
+				OF000000000000000000000B /* Services */,
+				OF000000000000000000000C /* Models */,
+				OF000000000000000000000D /* Utilities */,
+				OF000000000000000000000E /* Resources */,
+			);
+			path = OpenFlowCast;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				OF0000000000000000000003 /* OpenFlowCast.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000008 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000001 /* OpenFlowCastApp.swift */,
+				OF1000000000000000000021 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000009 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				OF000000000000000000000F /* Main */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000000A /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				OF0000000000000000000010 /* DI */,
+				OF0000000000000000000011 /* Errors */,
+				OF0000000000000000000012 /* State */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000000B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				OF0000000000000000000013 /* CastTransport */,
+				OF0000000000000000000014 /* DeviceDiscovery */,
+				OF0000000000000000000015 /* HTTPStreaming */,
+				OF0000000000000000000016 /* Logging */,
+				OF0000000000000000000017 /* MediaInspector */,
+				OF0000000000000000000018 /* PlaybackControl */,
+				OF000000000000000000001C /* PlaybackSession */,
+				OF0000000000000000000019 /* StreamPreparation */,
+				OF000000000000000000001A /* Subtitle */,
+				OF000000000000000000001D /* System */,
+				OF000000000000000000001B /* Transcoding */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000000C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000008 /* LogEntry.swift */,
+				OF1000000000000000000009 /* MediaFile.swift */,
+				OF100000000000000000000A /* MediaMetadata.swift */,
+				OF1000000000000000000026 /* MediaTrackSelection.swift */,
+				OF100000000000000000000B /* PlaybackDevice.swift */,
+				OF100000000000000000000C /* PlaybackStatus.swift */,
+				OF100000000000000000000D /* PreparedStream.swift */,
+				OF100000000000000000000E /* SubtitleTrack.swift */,
+				OF100000000000000000000F /* TranscodingJob.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000000D /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				OF100000000000000000001C /* AppKitFilePicker.swift */,
+				OF100000000000000000001D /* BinaryLocator.swift */,
+				OF100000000000000000001E /* Formatting.swift */,
+				OF100000000000000000001F /* LocalIPAddress.swift */,
+				OF1000000000000000000020 /* ProcessRunner.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000000E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000022 /* README.md */,
+				OF100000000000000000002A /* Tools */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000000F /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000005 /* MainView.swift */,
+				OF1000000000000000000006 /* MainViewModel.swift */,
+				OF1000000000000000000007 /* PreviewData.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000010 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000002 /* AppContainer.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000011 /* Errors */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000003 /* OpenFlowCastError.swift */,
+			);
+			path = Errors;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000012 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000004 /* AppSessionState.swift */,
+				OF1000000000000000000023 /* PlaybackSession.swift */,
+				OF1000000000000000000025 /* PlaybackSessionStateMachine.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000013 /* CastTransport */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000010 /* CastTransportProtocol.swift */,
+				OF1000000000000000000027 /* CastTransportFactory.swift */,
+				OF1000000000000000000028 /* ChromecastTransport.swift */,
+				OF1000000000000000000011 /* MockCastTransport.swift */,
+			);
+			path = CastTransport;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000014 /* DeviceDiscovery */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000012 /* DeviceDiscoveryService.swift */,
+			);
+			path = DeviceDiscovery;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000015 /* HTTPStreaming */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000013 /* HTTPStreamingServer.swift */,
+			);
+			path = HTTPStreaming;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000016 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000014 /* LoggingService.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000017 /* MediaInspector */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000015 /* FFprobeMediaInspector.swift */,
+				OF1000000000000000000016 /* MediaInspectorProtocol.swift */,
+			);
+			path = MediaInspector;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000018 /* PlaybackControl */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000017 /* PlaybackControlService.swift */,
+			);
+			path = PlaybackControl;
+			sourceTree = "<group>";
+		};
+		OF0000000000000000000019 /* StreamPreparation */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000018 /* PlaybackCompatibilityAnalyzer.swift */,
+				OF1000000000000000000019 /* StreamPreparationService.swift */,
+			);
+			path = StreamPreparation;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000001A /* Subtitle */ = {
+			isa = PBXGroup;
+			children = (
+				OF100000000000000000001A /* SubtitleService.swift */,
+			);
+			path = Subtitle;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000001B /* Transcoding */ = {
+			isa = PBXGroup;
+			children = (
+				OF100000000000000000001B /* TranscodingService.swift */,
+			);
+			path = Transcoding;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000001C /* PlaybackSession */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000024 /* PlaybackSessionManager.swift */,
+			);
+			path = PlaybackSession;
+			sourceTree = "<group>";
+		};
+		OF000000000000000000001D /* System */ = {
+			isa = PBXGroup;
+			children = (
+				OF1000000000000000000029 /* SleepPreventer.swift */,
+			);
+			path = System;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		OF0000000000000000000002 /* OpenFlowCast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = OF0000000000000000000020 /* Build configuration list for PBXNativeTarget "OpenFlowCast" */;
+			buildPhases = (
+				OF0000000000000000000021 /* Sources */,
+				OF0000000000000000000004 /* Frameworks */,
+				OF0000000000000000000022 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenFlowCast;
+			productName = OpenFlowCast;
+			productReference = OF0000000000000000000003 /* OpenFlowCast.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		OF0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					OF0000000000000000000002 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+				};
+			};
+			buildConfigurationList = OF0000000000000000000023 /* Build configuration list for PBXProject "OpenFlowCast" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = OF0000000000000000000005;
+			productRefGroup = OF0000000000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				OF0000000000000000000002 /* OpenFlowCast */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		OF0000000000000000000022 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				OF2000000000000000000028 /* Tools in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		OF0000000000000000000021 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				OF2000000000000000000001 /* OpenFlowCastApp.swift in Sources */,
+				OF2000000000000000000002 /* AppContainer.swift in Sources */,
+				OF2000000000000000000003 /* OpenFlowCastError.swift in Sources */,
+				OF2000000000000000000004 /* AppSessionState.swift in Sources */,
+				OF2000000000000000000021 /* PlaybackSession.swift in Sources */,
+				OF2000000000000000000023 /* PlaybackSessionStateMachine.swift in Sources */,
+				OF2000000000000000000005 /* MainView.swift in Sources */,
+				OF2000000000000000000006 /* MainViewModel.swift in Sources */,
+				OF2000000000000000000007 /* PreviewData.swift in Sources */,
+				OF2000000000000000000008 /* LogEntry.swift in Sources */,
+				OF2000000000000000000009 /* MediaFile.swift in Sources */,
+				OF200000000000000000000A /* MediaMetadata.swift in Sources */,
+				OF2000000000000000000024 /* MediaTrackSelection.swift in Sources */,
+				OF200000000000000000000B /* PlaybackDevice.swift in Sources */,
+				OF200000000000000000000C /* PlaybackStatus.swift in Sources */,
+				OF200000000000000000000D /* PreparedStream.swift in Sources */,
+				OF200000000000000000000E /* SubtitleTrack.swift in Sources */,
+				OF200000000000000000000F /* TranscodingJob.swift in Sources */,
+				OF2000000000000000000010 /* CastTransportProtocol.swift in Sources */,
+				OF2000000000000000000025 /* CastTransportFactory.swift in Sources */,
+				OF2000000000000000000026 /* ChromecastTransport.swift in Sources */,
+				OF2000000000000000000011 /* MockCastTransport.swift in Sources */,
+				OF2000000000000000000012 /* DeviceDiscoveryService.swift in Sources */,
+				OF2000000000000000000013 /* HTTPStreamingServer.swift in Sources */,
+				OF2000000000000000000014 /* LoggingService.swift in Sources */,
+				OF2000000000000000000015 /* FFprobeMediaInspector.swift in Sources */,
+				OF2000000000000000000016 /* MediaInspectorProtocol.swift in Sources */,
+				OF2000000000000000000017 /* PlaybackControlService.swift in Sources */,
+				OF2000000000000000000022 /* PlaybackSessionManager.swift in Sources */,
+				OF2000000000000000000018 /* PlaybackCompatibilityAnalyzer.swift in Sources */,
+				OF2000000000000000000019 /* StreamPreparationService.swift in Sources */,
+				OF200000000000000000001A /* SubtitleService.swift in Sources */,
+				OF2000000000000000000027 /* SleepPreventer.swift in Sources */,
+				OF200000000000000000001B /* TranscodingService.swift in Sources */,
+				OF200000000000000000001C /* AppKitFilePicker.swift in Sources */,
+				OF200000000000000000001D /* BinaryLocator.swift in Sources */,
+				OF200000000000000000001E /* Formatting.swift in Sources */,
+				OF200000000000000000001F /* LocalIPAddress.swift in Sources */,
+				OF2000000000000000000020 /* ProcessRunner.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		OF0000000000000000000024 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		OF0000000000000000000025 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES_AGGRESSIVE;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		OF0000000000000000000026 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6Y2MW63GK2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenFlowCast/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.openflowcast.OpenFlowCast;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		OF0000000000000000000027 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6Y2MW63GK2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenFlowCast/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.openflowcast.OpenFlowCast;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		OF0000000000000000000020 /* Build configuration list for PBXNativeTarget "OpenFlowCast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				OF0000000000000000000026 /* Debug */,
+				OF0000000000000000000027 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		OF0000000000000000000023 /* Build configuration list for PBXProject "OpenFlowCast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				OF0000000000000000000024 /* Debug */,
+				OF0000000000000000000025 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = OF0000000000000000000001 /* Project object */;
+}
